@@ -38,8 +38,8 @@
     background-color: #d4efdf;
     color: #196f3d;
     transform: scale(1.3,1.3);
-    margin-left: 100px;
-    margin-right: 69px;
+    margin-left: 120px;
+    margin-right: 95px;
 }
 /* Cambio de color de las celdas de la tabla con click */
 .resaltado-tabla {
@@ -50,7 +50,7 @@
 .cambio-color {
     color: #c0392b;
     transform: scale(1.2, 1.2);
-    margin-left: 80px;
+    margin-left: 100px;
     border-bottom: none;
 }
 /* Al pasar el mouse sobre cualquier celda, toda la fila cambia de color */
@@ -89,7 +89,7 @@ tr:hover td{
     object-fit: fill;
 }
 .ejemplos.oculto2 .contenido img{
-    max-height: 280px;
+    max-height: 360px;
     object-fit: fill;
     margin-left: auto;
     margin-right: auto;
@@ -100,6 +100,6 @@ tr:hover td{
     border: 1px solid #ccc;
     opacity: 1;
     visibility: visible;
-    height: 260px;
+    height: 240px;
     padding: 0px;
 }

@@ -14,7 +14,7 @@
         }
         body {
             font-family: Arial, sans-serif;
-            max-width: 900px;
+            max-width: 1100px;
             margin: 20px auto;
             padding: 10px;
             color: #222;
@@ -112,15 +112,17 @@
         <span>Convierte una matriz en imagen y aplícale operaciones matriciales.</span>
     </a>
 
-    <p onclick="ocultarLista('conceptos')">
-        Conceptos Básicos (Haz clic aquí para mostrar u ocultar la lista)
-    </p>
-    <ul id="conceptos">
-        <li onclick="resaltarElemento(this)">Álgebra: Manipulación de símbolos y ecuaciones.</li>
-        <li onclick="resaltarElemento(this)">Geometría: Estudio de las propiedades de figuras y espacios.</li>
-        <li onclick="resaltarElemento(this)">Cálculo: Análisis del cambio y del movimiento.</li>
-        <li onclick="resaltarElemento(this)">Estadística: Análisis y tratamiento de datos.</li>
-    </ul>
+    <div class="scroll">
+        <p onclick="ocultarLista('conceptos')">
+            Conceptos Básicos (Haz clic aquí para mostrar u ocultar la lista)
+        </p>
+        <ul id="conceptos">
+            <li onclick="resaltarElemento(this)">Álgebra: Manipulación de símbolos y ecuaciones.</li>
+            <li onclick="resaltarElemento(this)">Geometría: Estudio de las propiedades de figuras y espacios.</li>
+            <li onclick="resaltarElemento(this)">Cálculo: Análisis del cambio y del movimiento.</li>
+            <li onclick="resaltarElemento(this)">Estadística: Análisis y tratamiento de datos.</li>
+        </ul>
+    </div>
 
     <div class="scroll">
         <p>Tabla de Fórmulas (Haz clic en cualquier celda para cambiar su color)</p>
@@ -751,4 +753,10 @@
     </script>
     
 </body>
+
+<footer style="text-align: center;">
+    <p class="vacio" style="margin-top: 120px;"></p>
+    <p style="font-size: 20px;">Créditos por la estructura y código fuente a: Jorge Javier Pedrozo Romero</p>
+    <p style="font-size: 15px;">Modificado por: Wilberth Yussef Solís Cruz</p>
+</footer>
 </html>

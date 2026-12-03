@@ -29,5 +29,29 @@ const publicaciones = [
     archivo: "entradas/ecuaciones.js",
     fecha: "29-10-2026",
     resumen: "Ecuaciones de primer grado y sus diferentes soluciones."
+  },
+
+  {
+    id: "05m1",
+    titulo: "Matrices I",
+    archivo: "entradas/matrices1.js",
+    fecha: "22-11-2026",
+    resumen: "Introducción a las matrices y sus operaciones básicas."
+  },
+
+  {
+    id: "06m2",
+    titulo: "Matrices II",
+    archivo: "entradas/matrices2.js",
+    fecha: "27-11-2026",
+    resumen: "Determinantes, de 2x2, 3x3 con sarrus y cofactores."
+  },
+
+  {
+    id: "07m3",
+    titulo: "Matrices III",
+    archivo: "entradas/matrices3.js",
+    fecha: "30-11-2026",
+    resumen: "Sistemas de ecuaciones, con Gauss y Gauss-Jordan."
   }
 ];

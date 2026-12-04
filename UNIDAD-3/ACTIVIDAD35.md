@@ -466,7 +466,6 @@ $$
 -6\\
 8
 \end{bmatrix}
-\
 $$
 El determinante de A es 0, por lo que no tiene inversa
 

@@ -53,5 +53,13 @@ const publicaciones = [
     archivo: "entradas/matrices3.js",
     fecha: "30-11-2026",
     resumen: "Sistemas de ecuaciones, con Gauss y Gauss-Jordan."
+  },
+
+  {
+    id: "08m4",
+    titulo: "Matrices IV",
+    archivo: "entradas/matrices4.js",
+    fecha: "04-12-2026",
+    resumen: "Matriz inversa de cualquier orden, Cramer, ecuaciones cuadráticas y matriciales."
   }
 ];

@@ -15,38 +15,38 @@ contenidoEntrada = `
 
     <h3 id="tipossol">¿Cuántas soluciones puede tener?</h3>
     <p>Una ecuación con 3 incógnitas representa un plano en el espacio. La solución del sistema es el <strong>punto donde se cruzan todos los planos</strong>.</p>
+    <table>
+        <tr><th>Tipo de sistema</th><th>Cómo se reconoce</th><th>Resultado</th></tr>
+        <tr>
+            <td><strong>Compatible determinado</strong></td>
+            <td>Matriz con determinante ≠ 0</td>
+            <td><strong>Una solución</strong> (valores concretos)</td>
+        </tr>
+        <tr>
+            <td><strong>Compatible indeterminado</strong></td>
+            <td>0 = 0 (renglón de ceros)</td>
+            <td><strong>Infinitas soluciones</strong></td>
+        </tr>
+        <tr>
+            <td><strong>Incompatible</strong></td>
+            <td>0 = número ≠ 0</td>
+            <td><strong>No hay solución</strong></td>
+        </tr>
+    </table>
+
     <div class="scroll">
-        <table>
-            <tr><th>Tipo de sistema</th><th>Cómo se reconoce</th><th>Resultado</th></tr>
+        <h4>Ejemplo de comprobación</h4>
+        <p>Sistema: <strong>x + y + z = 6</strong>, <strong>2x − y + z = 3</strong>, <strong>x + 2y − z = 2</strong></p>
+        <p>Solución propuesta: <strong>x = 1</strong>, <strong>y = 2</strong>, <strong>z = 3</strong></p>
+        <table class="factorc">
+            <tr><th>Ecuación 1</th><th>Ecuación 2</th><th>Ecuación 3</th></tr>
             <tr>
-                <td><strong>Compatible determinado</strong></td>
-                <td>Matriz con determinante ≠ 0</td>
-                <td><strong>Una solución</strong> (valores concretos)</td>
-            </tr>
-            <tr>
-                <td><strong>Compatible indeterminado</strong></td>
-                <td>0 = 0 (renglón de ceros)</td>
-                <td><strong>Infinitas soluciones</strong></td>
-            </tr>
-            <tr>
-                <td><strong>Incompatible</strong></td>
-                <td>0 = número ≠ 0</td>
-                <td><strong>No hay solución</strong></td>
+                <td>1 + 2 + 3 = 6 ✓</td>
+                <td>2(1) − 2 + 3 = 3 ✓</td>
+                <td>1 + 2(2) − 3 = 2 ✓</td>
             </tr>
         </table>
     </div>
-
-    <h4>Ejemplo de comprobación</h4>
-    <p>Sistema: <strong>x + y + z = 6</strong>, <strong>2x − y + z = 3</strong>, <strong>x + 2y − z = 2</strong></p>
-    <p>Solución propuesta: <strong>x = 1</strong>, <strong>y = 2</strong>, <strong>z = 3</strong></p>
-    <table class="factorc">
-        <tr><th>Ecuación 1</th><th>Ecuación 2</th><th>Ecuación 3</th></tr>
-        <tr>
-            <td>1 + 2 + 3 = 6 ✓</td>
-            <td>2(1) − 2 + 3 = 3 ✓</td>
-            <td>1 + 2(2) − 3 = 2 ✓</td>
-        </tr>
-    </table>
 
     <div class="scroll">
         <h3>Matriz de coeficientes y aumentada</h3>

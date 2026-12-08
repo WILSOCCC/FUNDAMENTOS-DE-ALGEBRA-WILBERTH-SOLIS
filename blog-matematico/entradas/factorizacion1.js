@@ -25,44 +25,48 @@ contenidoEntrada = `
 
     <h4>Resolución con término común:</h4>
     <h5>Ejemplo 1</h5>
-    <p>Tenemos esta expresión: <strong>12x + 6</strong></p>
-    <p>El MCD de los dos coeficientes es: <strong>6</strong></p>
-    <p>Como la literal <strong>x</strong> no se repite en todos los términos no lo
-    tomamos como factor común.</p>
-    <p>Los coeficientes se dividen entre el factor común:</p>
-    <div class="factorc">
-        <p><strong>12x / 6 = 2x</strong></p>
-        <p><strong>6 / 6 = 1</strong></p>
+    <div class="scroll">
+        <p>Tenemos esta expresión: <strong>12x + 6</strong></p>
+        <p>El MCD de los dos coeficientes es: <strong>6</strong></p>
+        <p>Como la literal <strong>x</strong> no se repite en todos los términos no lo
+        tomamos como factor común.</p>
+        <p>Los coeficientes se dividen entre el factor común:</p>
+        <div class="factorc">
+            <p><strong>12x / 6 = 2x</strong></p>
+            <p><strong>6 / 6 = 1</strong></p>
+        </div>
+        <p>Los resultados se agrupan en un paréntesis, junto con sus literales correspondientes,
+        y el factor común se coloca multiplicando el paréntesis: <strong>6(2x + 1)</strong>
+        , esa es la factorización de la expresión por término común.</p>
     </div>
-    <p>Los resultados se agrupan en un paréntesis, junto con sus literales correspondientes,
-    y el factor común se coloca multiplicando el paréntesis: <strong>6(2x + 1)</strong>
-    , esa es la factorización de la expresión por término común.</p>
 
-    <table>
-        <tr>
-            <th>
-                Polinomio
-            </th>
-            <th>
-                Factorizado
-            </th>
-        </tr>
-        <tr>
-            <td>
-                12x + 6
-            </td>
-            <td>
-                6(2x + 1)
-            </td>
-        </tr>
-    </table>
+    <div class="scroll">
+        <table>
+            <tr>
+                <th>
+                    Polinomio
+                </th>
+                <th>
+                    Factorizado
+                </th>
+            </tr>
+            <tr>
+                <td>
+                    12x + 6
+                </td>
+                <td>
+                    6(2x + 1)
+                </td>
+            </tr>
+        </table>
 
-    <p>Comprobamos multiplicando de vuelta:</p>
-    <div class="factorc">
-        <p><strong>6 * 2x = 12x</strong></p>
-        <p><strong>6 * 1 = 6</strong></p>
+        <p>Comprobamos multiplicando de vuelta:</p>
+        <div class="factorc">
+            <p><strong>6 * 2x = 12x</strong></p>
+            <p><strong>6 * 1 = 6</strong></p>
+        </div>
+        <p>Obtenemos la misma expresión de antes: <strong>12x + 6</strong></p>
     </div>
-    <p>Obtenemos la misma expresión de antes: <strong>12x + 6</strong></p>
 
     <div class="scroll">
         <h5>Ejemplo 2</h5>
@@ -371,4 +375,8 @@ contenidoEntrada = `
             </tr>
         </table>
     </div>
+    <footer style="text-align: center; font-size: 25px; font-weight: bold;">
+        <p>Siguiente entrada: <a href="entrada.html?id=03f2">Factorización II</a></p>
+        <p>Autor: <strong>Wilberth Yussef Solís Cruz</strong></p>
+    </footer>
 </section>`;

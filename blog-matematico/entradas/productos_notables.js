@@ -28,12 +28,14 @@ contenidoEntrada = `
     <p>Finalmente, se eleva el segundo término al cuadrado: <strong>b²</strong></p>
     <p>Se unen los resultados: <strong>a² + 2ab + b²</strong></p>
 
-    <h4>Resolución con el ejemplo de arriba:</h4>
-    <p>Tenemos: <strong>(2x - 4)²</strong></p>
-    <p>Se eleva el primer término al cuadrado: (2x)² = <strong>4x²</strong></p>
-    <p>Se saca el DOBLE de la MULTIPLICACIÓN de los dos términos: 2(2x)(-4) = <strong>-16x</strong></p>
-    <p>Finalmente, se eleva el segundo término al cuadrado: (-4)² = <strong>16</strong></p>
-    <p>Se unen los resultados: <strong>4x² - 16x + 16</strong> taraan!</p>
+    <div class="scroll">
+        <h4>Resolución con el ejemplo de arriba:</h4>
+        <p>Tenemos: <strong>(2x - 4)²</strong></p>
+        <p>Se eleva el primer término al cuadrado: (2x)² = <strong>4x²</strong></p>
+        <p>Se saca el DOBLE de la MULTIPLICACIÓN de los dos términos: 2(2x)(-4) = <strong>-16x</strong></p>
+        <p>Finalmente, se eleva el segundo término al cuadrado: (-4)² = <strong>16</strong></p>
+        <p>Se unen los resultados: <strong>4x² - 16x + 16</strong> taraan!</p>
+    </div>
 
     <div class="scroll">
         <h4>Comprobación con el método de la tabla</h4>
@@ -163,4 +165,8 @@ contenidoEntrada = `
             </tr>
         </table>
     </div>
+    <footer style="text-align: center; font-size: 25px; font-weight: bold;">
+        <p>Tema de productos notables completado.</p>
+        <p>Autor: <strong>Wilberth Yussef Solís Cruz</strong></p>
+    </footer>
 </section>`;

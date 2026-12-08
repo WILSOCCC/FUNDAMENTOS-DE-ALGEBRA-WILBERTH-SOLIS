@@ -30,13 +30,15 @@ contenidoEntrada = `
     ambos lados por el coeficiente que multiplica a <strong>x</strong>:</p>
     <p style="text-align: center;"><strong>8x/8 = 24/8</strong></p>
     <p style="text-align: center;"><strong>x = 3</strong></p>
-    <p>Ahora sabemos que el valor de la incógnita es 3. Comprobamos sustituyendo el valor en la
-    igualdad original: </p>
-    <p style="text-align: center;"><strong>8(3) - 6</strong></p>
-    <p style="text-align: center;"><strong>24 - 6</strong></p>
-    <p style="text-align: center;"><strong>18</strong></p>
-    <p>Comprobamos que la igualdad sí se cumple con este valor por lo que resolvimos correctamente
-    esta ecuación entera.</p>
+    <div class="scroll">
+        <p>Ahora sabemos que el valor de la incógnita es 3. Comprobamos sustituyendo el valor en la
+        igualdad original: </p>
+        <p style="text-align: center;"><strong>8(3) - 6</strong></p>
+        <p style="text-align: center;"><strong>24 - 6</strong></p>
+        <p style="text-align: center;"><strong>18</strong></p>
+        <p>Comprobamos que la igualdad sí se cumple con este valor por lo que resolvimos correctamente
+        esta ecuación entera.</p>
+    </div>
 
     <div class="scroll">
         <h5>Ejemplo 2, con atajos</h5>
@@ -291,4 +293,8 @@ contenidoEntrada = `
         <p>Ambos enunciados se cumplen por lo que comprobamos que el resultado de la ecuación sí
         satisface los enunciados originales.</p>
     </div>
+    <footer style="text-align: center; font-size: 25px; font-weight: bold;">
+        <p>Tema de ecuaciones de primer grado completado</p>
+        <p>Autor: <strong>Wilberth Yussef Solís Cruz</strong></p>
+    </footer>
 </section>`;

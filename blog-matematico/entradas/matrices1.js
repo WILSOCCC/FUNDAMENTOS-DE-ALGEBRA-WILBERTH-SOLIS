@@ -14,9 +14,7 @@ contenidoEntrada = `
     <p>Ejemplo: la matriz <strong>A</strong> de orden 2 × 3 es:</p>
     <img class="centro" src="multimedia/matrices/M1-1.png">
 
-    <div class="scroll">
-        <p>Imaginemos que una imagen digital es una matriz: cada número representa la intensidad de un <strong>pixel</strong>. Por ejemplo, <strong>0</strong> representa negro y <strong>255</strong> blanco. Una imagen en blanco y negro se puede ver como una matriz de valores entre 0 y 255.</p>
-    </div>
+    <p>Imaginemos que una imagen digital es una matriz: cada número representa la intensidad de un <strong>pixel</strong>. Por ejemplo, <strong>0</strong> representa negro y <strong>255</strong> blanco. Una imagen en blanco y negro se puede ver como una matriz de valores entre 0 y 255.</p>
 
     <h3 id="tipos">Tipos de matrices</h3>
 

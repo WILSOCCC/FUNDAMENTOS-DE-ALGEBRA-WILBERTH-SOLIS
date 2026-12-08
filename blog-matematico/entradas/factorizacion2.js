@@ -486,5 +486,10 @@ contenidoEntrada = `
         </ul>
 
         <a href="index.html#estra" style="font-size: 30px;">Ver la estrategia con un diagrama interactivo</a>
-    </div>  
+    </div>
+    <footer style="text-align: center; font-size: 25px; font-weight: bold;">
+        <p>Tema de factorización completado.</p>
+        <p>Entrada anterior: <a href="entrada.html?id=02f1">Factorización I</a></p>
+        <p>Autor: <strong>Wilberth Yussef Solís Cruz</strong></p>
+    </footer>
 </section>`;

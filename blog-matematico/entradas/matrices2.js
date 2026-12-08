@@ -17,11 +17,14 @@ contenidoEntrada = `
 
     <h3 id="2x2">Determinante de una matriz 2×2</h3>
     <p>Para una matriz de 2×2 el cálculo es sencillo: se multiplica la <strong>diagonal principal</strong> (de la esquina superior izquierda a la inferior derecha) y se le resta el <strong>producto de la diagonal secundaria</strong>.</p>
-    <p>Si la matriz tiene elementos <strong>a, b, c, d</strong>:</p>
-    <img class="centro" src="multimedia/matrices/M2-1.png">
-
-    <h4>Ejemplos del determinante 2×2</h4>
-    <img class="centro" style="margin-bottom: 40px" src="multimedia/matrices/M2-2.png">
+    <div class="scroll">
+        <p>Si la matriz tiene elementos <strong>a, b, c, d</strong>:</p>
+        <img class="centro" src="multimedia/matrices/M2-1.png">
+    </div>
+    <div class="scroll">
+        <h4>Ejemplos del determinante 2×2</h4>
+        <img class="centro" style="margin-bottom: 40px" src="multimedia/matrices/M2-2.png">
+    </div>
     <div class="scroll">
         <img class="centro" style="margin-bottom: 40px" src="multimedia/matrices/M2-3.png">
     </div>

@@ -22,10 +22,14 @@ contenidoEntrada = `
     <h4>Ejemplos con la matriz inversa</h4>
 
     <h5>Ejemplo 1: Sistema 2×2</h5>
-    <p>Sistema:</p>
-    <img class="centro" src="multimedia/matrices/M3-14.png">
-    <p>La matriz de coeficientes es:</p>
-    <img class="centro" src="multimedia/matrices/M3-15.png">
+    <div class="scroll">
+        <p>Sistema:</p>
+        <img class="centro" src="multimedia/matrices/M3-14.png">
+    </div>
+    <div class="scroll">
+        <p>La matriz de coeficientes es:</p>
+        <img class="centro" src="multimedia/matrices/M3-15.png">
+    </div>
     <div class="scroll">
         <p>Y su inversa es:</p>
         <img class="centro" src="multimedia/matrices/M4-1.png">
